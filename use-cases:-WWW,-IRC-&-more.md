@@ -1,0 +1,3 @@
+Tinyproxy can be used for websurfing, IRC chatting and more (Jabber / XMMP...). 
+
+Tinyproxy will then "hide" the real IP of the user. Visit sites like "doIleak.com" or similar checker sites to verify no IP leakage occurs. The slowdown with a fast server is low (sometimes it actually feels faster than surfing directly) and is much faster than TorBrowser or some of the VPNs. So a HTTP / HTTPS proxy is a viable option if anonymity is desired but not absolutely critical and speed does matter. A simple proxy will not offer as much security as TorBrowser delivers.
