@@ -3,7 +3,7 @@ The config file is not exactly succinct, so here is a copy + paste example that 
 Do you have **more** cheat codes? Join us at
 
 
-irc://#tinyproxy@irc.freenode.net 
+    irc://#tinyproxy@irc.freenode.net 
 
 [#IRC]( irc://#tinyproxy@irc.freenode.net)  or click this:  [irc](irc://irc.freenode.net:6667/%23tinyproxy )     
 
