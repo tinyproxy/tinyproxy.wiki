@@ -1,10 +1,11 @@
 The config file is not exactly succinct, so here is a copy + paste example that should give you a working open proxy for 5 ports including IRC.
 
-Do you have more cheat codes? Join us at
+Do you have **more** cheat codes? Join us at
 
 
 irc://#tinyproxy@irc.freenode.net 
 
+[#IRC]( irc://#tinyproxy@irc.freenode.net)   [irc](irc://irc.freenode.net:6667/%23tinyproxy )     
 
 irc://irc.freenode.net:6667/%23tinyproxy  
 
