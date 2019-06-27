@@ -1,4 +1,4 @@
-The config file is not exactly succinct, so here is a copy + paste example that should give you a working open proxy for 5 ports including IRC.
+The config file is not exactly succinct, so here is a **brief** copy + paste example that should give you a working open proxy for 5 ports including IRC.
 
 Do you have **more** cheat codes? Join us at
 
