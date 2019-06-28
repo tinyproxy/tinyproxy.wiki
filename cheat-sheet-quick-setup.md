@@ -5,7 +5,7 @@ Do you have **more** cheat codes? Join us at
 
     irc://#tinyproxy@irc.freenode.net 
 
-[#IRC]( irc://#tinyproxy@irc.freenode.net)  or click this:  [irc](irc://irc.freenode.net:6667/%23tinyproxy )  or webchat captcha [link](http://webchat.freenode.net/?channels=tinyproxy)   
+Click on  [IRC-link](irc://irc.freenode.net:6667/%23tinyproxy ) or maybe [#IRC]( irc://#tinyproxy@irc.freenode.net)  or webchat captcha [link](http://webchat.freenode.net/?channels=tinyproxy)   
 
 irc://irc.freenode.net:6667/%23tinyproxy  
 
