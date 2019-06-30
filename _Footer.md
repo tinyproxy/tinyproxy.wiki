@@ -1,1 +1,1 @@
-wiki editors, please use preview function as to not flood the devel mail feed
+wiki editors, please https://github.com/n3mxnet/tinyproxy/wiki or here use preview function as to not flood the devel mail feed
