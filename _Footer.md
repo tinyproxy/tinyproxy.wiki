@@ -1,1 +1,1 @@
-please use https://github.com/n3mxnet/tinyproxy/wiki or here use preview function as to not flood the devel mail feed
+Please use https://github.com/n3mxnet/tinyproxy/wiki & here use preview function to not flood the devel mail feed.
