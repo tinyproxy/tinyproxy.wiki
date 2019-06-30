@@ -1,3 +1,5 @@
+# for main editor wiki please go to https://github.com/n3mxnet/tinyproxy/wiki
+
 # Tinyproxy
 
 Tinyproxy is a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems. Designed from the ground up to be fast and yet small, it is an ideal solution for use cases such as embedded deployments where a full featured HTTP proxy is required, but the system resources for a larger proxy are unavailable.
