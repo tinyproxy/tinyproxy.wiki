@@ -1,4 +1,4 @@
-#### for main editor wiki please go to https://github.com/n3mxnet/tinyproxy/wiki
+#### for community-editable wiki please go to https://github.com/n3mxnet/tinyproxy/wiki
 
 # Tinyproxy
 
