@@ -10,7 +10,7 @@ Tinyproxy is distributed using the GNU GPL license (version 2 or above).
 
 Tinyproxy has a **small footprint** and requires very little in the way of system resources. The memory footprint tends to be around 2 MB with glibc, and the CPU load increases linearly with the number of simultaneous connections (depending on the speed of the connection). Thus, Tinyproxy can be run on an older machine, or on a network appliance such as a Linux-based broadband router, without any noticeable impact on performance.
 
-Tinyproxy requires only a **minimal POSIX environment** to build and operate. It can use additional libraries to add functionality though.
+Tinyproxy requires only a **minimal POSIX environment** to build and operate.
 
 Tinyproxy allows forwarding of **HTTPS connections** without modifying traffic in any way through the `CONNECT` method (see the `ConnectPort` directive).
 
@@ -39,7 +39,7 @@ With a bit of configuration (specifically, making Tinyproxy created files owned 
 
 If you feel that the Tinyproxy binary package in your operating system is not recent, please contact the package maintainer for that particular operating system. If this fails, you can always compile the latest stable version from source code.
 
-We distribute Tinyproxy in source code form, and it has to be compiled in order to be used on your system. Please see the INSTALL file in the source code tree for build instructions. The current stable version of Tinyproxy is available as tinyproxy-1.8.4.tar.bz2. It was released on January 1, 2016. The Tinyproxy 1.8.4 NEWS file contains the release notes. You can verify the tarball using its PGP signature. You can also browse the older releases of Tinyproxy.
+We distribute Tinyproxy in source code form, and it has to be compiled in order to be used on your system. Please see the INSTALL file in the source code tree for build instructions.
 
 We use Git as the version control system for the Tinyproxy source code repository. To get a copy of the Tinyproxy repository, use the command:
 
