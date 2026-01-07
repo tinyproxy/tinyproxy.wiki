@@ -58,4 +58,4 @@ man tinyproxy tinyproxy.conf
 * tinyproxy-commits-list is the mailing list for Tinyproxy commit notifications.
 * tinyproxy-bugs-list is the mailing list for Tinyproxy bug change notifications.
 * Feel free to report a new bug if you are sure it is a bug. If you are unsure, please ask on the mailing list.
-* Tinyproxy developers hang out in #tinyproxy on irc.freenode.net.
+* Tinyproxy developers hang out in #tinyproxy on irc.libera.chat.
